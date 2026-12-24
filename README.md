@@ -1,2 +1,4 @@
-# my-first-repo
-My first repository
+# 我的第一个仓库
+这是我在 GitHub 上的第一个项目。
+- 创建时间：今天
+- 用途：学习 GitHub
